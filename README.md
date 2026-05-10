@@ -1,8 +1,7 @@
-# AD Glove Dashboard Preview
+# I-THREAD · Smart-Textile Health Monitoring
 
-Public live preview of the AD wearable glove dashboard (patient + doctor demo views).
+Public preview site for the I-THREAD research direction on AI-driven healthcare technologies for neurodegenerative diseases (Parkinson's, Alzheimer's), enabled by smart textiles.
 
-- **Source of truth:** [github.com/CZ114/ainone-dashboard](https://github.com/CZ114/ainone-dashboard) → `docs/ad-dashboard/`
-- **Live URL:** https://jewelina95.github.io/ad-glove-preview/
-- **What it is:** Static HTML demo with mock patient data (3 patient profiles)
-- **Real-time ESP32 data** requires running the FastAPI backend in the source repo locally
+- **Live URL:** https://jewelina95.github.io/i-thread-glove/
+- **Status:** Visual research prototype. All data shown are de-identified examples.
+- **Not** a substitute for clinical diagnosis.

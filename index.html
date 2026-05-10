@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-i18n="index.title">AD 多智能体手套 · Dashboard 入口</title>
+<title data-i18n="index.title">I-THREAD · 智能纺织健康监测</title>
 <link rel="icon" href="assets/i-thread-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/brand.css">
 <style>
@@ -159,7 +159,7 @@ footer {
 
 <header class="hero">
   <h1 data-i18n="index.h1">AD 多智能体手套 · Dashboard</h1>
-  <p data-i18n="index.hero">EDA + PPG + IMU + 麦克风的可穿戴手套，搭配多智能体推理引擎，对阿尔兹海默症患者做实时监测与干预。下面分别是患者端和医生端入口。</p>
+  <p data-i18n="index.hero">我们的另一个研究方向聚焦于神经退行性疾病（如帕金森病、阿尔兹海默症）的 AI 医疗技术。通过先进的 AI 方法与智能纺织品支持的持续健康监测，我们希望为患者、医生与照护者提供更个性化、主动且易得的长期照护——让 AI 健康技术像人们日常穿着的衣物一样，自然地融入生活。</p>
 </header>
 
 <div class="wrap">
@@ -169,82 +169,42 @@ footer {
   <a class="tile patient" href="patient.html">
     <div class="icon">🌿</div>
     <h2><span data-i18n="index.tile.patient.h">患者端</span> <span class="demo-badge" data-i18n="index.demo">DEMO</span></h2>
-    <p data-i18n="index.tile.patient.p">给本人或家属看。简单、温和，告诉你"今天怎么样"和"接下来该做什么"。</p>
-    <ul>
-      <li data-i18n="index.tile.patient.l1">今日红黄绿状态灯</li>
-      <li data-i18n="index.tile.patient.l2">心率、活动、睡眠、心情</li>
-      <li data-i18n="index.tile.patient.l3">吃药 / 散步 / 联系家人</li>
-      <li data-i18n="index.tile.patient.l4">一键听音乐 / 呼吸放松</li>
-    </ul>
+    <p data-i18n="index.tile.patient.p">面向患者与家属。一目了然地展示今天的总体状态。</p>
     <div class="cta" data-i18n="index.tile.patient.cta">进入患者端 →</div>
   </a>
 
   <a class="tile doctor" href="doctor.html">
     <div class="icon">🩺</div>
     <h2><span data-i18n="index.tile.doctor.h">医生端</span> <span class="demo-badge" data-i18n="index.demo">DEMO</span></h2>
-    <p data-i18n="index.tile.doctor.p">给临床医生看 mock 数据 + Agent 推理。所有卡片可点开看详情。</p>
-    <ul>
-      <li data-i18n="index.tile.doctor.l1">AD 分期 + 置信度（SCD→Severe）</li>
-      <li data-i18n="index.tile.doctor.l2">HRV / 步态 / EDA / 语音 可点开</li>
-      <li data-i18n="index.tile.doctor.l3">5 cadence 时间尺度详情</li>
-      <li data-i18n="index.tile.doctor.l4">实际生成临床/家属周报</li>
-    </ul>
+    <p data-i18n="index.tile.doctor.p">面向临床医生。提供长期监测概览与周期性报告。</p>
     <div class="cta" data-i18n="index.tile.doctor.cta">进入医生端 →</div>
   </a>
 
   <a class="tile realtime" href="javascript:void(0)" onclick="openRealtimeModal()">
     <div class="icon">📡</div>
     <h2><span data-i18n="index.tile.rt.h">实时面板</span> <span class="live-badge" data-i18n="index.local">本机</span></h2>
-    <p data-i18n="index.tile.rt.p">给开发/研究自己用。直连本机 backend + ESP32，实时显示真实传感器流。</p>
-    <ul>
-      <li data-i18n="index.tile.rt.l1">真实 USB Serial / BLE / WiFi 数据</li>
-      <li data-i18n="index.tile.rt.l2">多通道实时波形（陈哲做的）</li>
-      <li data-i18n="index.tile.rt.l3">录制 / 回放 / Claude AI 聊天</li>
-      <li data-i18n="index.tile.rt.l4">需要本机跑 backend，点查看说明</li>
-    </ul>
-    <div class="cta" data-i18n="index.tile.rt.cta">查看本机运行说明 →</div>
+    <p data-i18n="index.tile.rt.p">面向研究团队。展示来自可穿戴设备的实时传感数据流。</p>
+    <div class="cta" data-i18n="index.tile.rt.cta">了解更多 →</div>
   </a>
 
 </div>
 
 <div class="aux">
-  <strong data-i18n="index.aux.bg">研究背景：</strong>
-  <span><span data-i18n="index.aux.txt">本系统的临床知识库、Agent 架构、传感器原理、合成数据校准等技术细节，见</span>
-  <a href="https://jewelina95.github.io/ad-wiki-pages/" target="_blank" data-i18n="index.aux.link">AD Wiki ↗</a><span data-i18n="index.aux.tail">。当前页面为可视化原型，数据为脱敏 mock。</span></span>
+  <strong data-i18n="index.aux.bg">说明：</strong>
+  <span data-i18n="index.aux.txt">当前页面为可视化原型，所有数据均为脱敏样例。</span>
 </div>
 
 <footer data-i18n="index.footer">
-  AD 多智能体手套 · 多智能体监测系统 · 原型 v0.1 · 不可替代医生诊断
+  I-THREAD · 智能纺织健康监测 · 研究原型 · 不可替代医生诊断
 </footer>
 
 </div>
 
 <div id="rtModal" onclick="if(event.target===this) closeRtModal()">
   <div class="panel">
-    <h2 data-i18n="index.modal.h">📡 实时面板需要本机运行</h2>
-    <p style="color:var(--muted);font-size:14px" data-i18n="index.modal.lead">实时 ESP32 传感器数据是 React 应用 + FastAPI backend，无法部署到静态 GitHub Pages。需要在你电脑上跑起来：</p>
-
-    <h3 data-i18n="index.modal.s1">1. Clone 代码</h3>
-<pre>git clone https://github.com/CZ114/ainone-dashboard.git
-cd ainone-dashboard</pre>
-
-    <h3 data-i18n="index.modal.s2">2. 启动 backend（终端 1）</h3>
-<pre>cd backend
-pip install -r requirements.txt
-python run.py
-# listening on http://localhost:8000</pre>
-
-    <h3 data-i18n="index.modal.s3">3. 启动 frontend（终端 2）</h3>
-<pre>cd frontend
-npm install
-npm run dev
-# open http://localhost:5173</pre>
-
-    <h3 data-i18n="index.modal.s4">4. 插上 ESP32 板，访问 /dashboard</h3>
-    <p style="font-size:13px" data-i18n="index.modal.if">如果你已经在跑了，点这个直接打开：</p>
-    <a class="openbtn" href="http://localhost:5173/dashboard" target="_blank" data-i18n="index.modal.openbtn">打开 localhost:5173/dashboard ↗</a>
-    <a class="openbtn" href="https://github.com/CZ114/ainone-dashboard#readme" target="_blank" style="background:#1c1917" data-i18n="index.modal.readme">看 README ↗</a>
-    <button class="closebtn" onclick="closeRtModal()" data-i18n="index.modal.close">关闭</button>
+    <h2 data-i18n="index.modal.h">📡 实时面板在本机运行</h2>
+    <p style="color:var(--muted);font-size:14px" data-i18n="index.modal.lead">实时传感模块在研究环境中本地运行，未在公开页面上展示。如需了解更多，请联系研究团队。</p>
+    <button class="closebtn" onclick="closeRtModal()" data-i18n="index.modal.close" style="margin-top:16px">关闭</button>
   </div>
 </div>
 
